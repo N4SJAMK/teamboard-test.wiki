@@ -1,7 +1,8 @@
 # Ixonos Visual Test
 
 ## Online performance testing
-TBD
+TBD  
+**Current issues**
 
 ## Offline acceptance testing
 TBD
