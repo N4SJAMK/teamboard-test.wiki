@@ -1,6 +1,9 @@
 # fMBT regression test results:
 
 
+## SUT configuration
+
+
 ## Execution Day:
 
 
@@ -9,5 +12,4 @@
 
 
 ## More Info
-
 
