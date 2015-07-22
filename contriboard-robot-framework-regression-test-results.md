@@ -17,5 +17,8 @@ IMG versio	v0.1.10
 
 ## Verdict/Result
 
+Not run?
 
 ## More Info
+
+Paviaan knows all!
