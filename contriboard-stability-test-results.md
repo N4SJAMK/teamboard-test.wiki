@@ -3,7 +3,7 @@
 
 ## SUT configuration
 
-VAGRANT ENVIRONMENT
+  * VAGRANT ENVIRONMENT
 
 
 ## Execution Day:
