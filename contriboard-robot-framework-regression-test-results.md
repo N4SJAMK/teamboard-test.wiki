@@ -21,4 +21,4 @@ Not run?
 
 ## More Info
 
-Paviaan knows all!
+Paviaani knows all!
