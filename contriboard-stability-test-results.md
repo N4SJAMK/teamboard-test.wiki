@@ -1,16 +1,20 @@
 # Stability test results:
 
 
-## SUT configuration
+## SUT configuration (VAGRANT ENVIRONMENT)
 
-  * VAGRANT ENVIRONMENT
-
+Client versio	v1.2.94
+API versio	v0.4.35
+IMG versio	v0.1.10
 
 ## Execution Day:
+
+22.7.2015 13:30
 
 
 
 ## Verdict/Result
 
+TBD
 
 ## More Info
