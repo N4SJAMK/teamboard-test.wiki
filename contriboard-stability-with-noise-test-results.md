@@ -1,4 +1,4 @@
-# Robot Framework regression test results:
+# Functionality testing with Noise:
 
 ## SUT configuration
 
