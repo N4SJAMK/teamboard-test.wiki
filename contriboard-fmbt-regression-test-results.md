@@ -3,10 +3,10 @@
 
 ## SUT configuration
 
-Client versio	v1.2.100
-API versio	v0.4.38
-IO versio       v0.2.9
-IMG versio	v0.1.10
+* Client version	v1.2.100
+* API version	v0.4.38
+* IO version       v0.2.9
+* IMG version	v0.1.10
 
 
 ## Execution Day:
