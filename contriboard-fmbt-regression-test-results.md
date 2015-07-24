@@ -20,6 +20,6 @@ pass: step limit reached
 (1000 steps)
 
 ## More Info
-![Testmodel](https://dl.dropboxusercontent.com/s/eamatsm5rsl6sbo/test.aal.states.png?dl=0)
+![Testmodel](https://raw.githubusercontent.com/N4SJAMK/teamboard-test/4a0fc000e6fe3774870a830d50ca3ff8c51d7432/fmbt/Contriboard/test.aal.states.png)
 
 [Commit](https://github.com/N4SJAMK/teamboard-test/commit/4a0fc000e6fe3774870a830d50ca3ff8c51d7432)
