@@ -22,3 +22,4 @@ pass: step limit reached
 ## More Info
 ![Testmodel](https://dl.dropboxusercontent.com/s/eamatsm5rsl6sbo/test.aal.states.png?dl=0)
 
+[Commit](https://github.com/N4SJAMK/teamboard-test/commit/4a0fc000e6fe3774870a830d50ca3ff8c51d7432)
