@@ -1,4 +1,4 @@
-# Robot Framework regression test results:
+# Manual test results:
 
 
 ## SUT configuration
@@ -11,9 +11,6 @@
 ## Execution Day:
 
 24.7.2015 13:03
-
-## Script version
-
 
 ## Verdict/Result
 
