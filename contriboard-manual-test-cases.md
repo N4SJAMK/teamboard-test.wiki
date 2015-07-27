@@ -16,8 +16,8 @@
 
 
 ## Verdict/Result
+
 [Result list](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540 )
 ![Charts](http://st2015.n4sjamk.org/Testlink1911/lib/results/overallPieChart.php?apikey=&tplan_id=20540)
 ## More Info
-
-[Paviaani](https://github.com/Paviaani) knows all!
+These tests are run with ipad chrome and linux mozilla firefox.
