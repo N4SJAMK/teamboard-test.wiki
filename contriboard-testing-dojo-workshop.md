@@ -1,8 +1,6 @@
 ## Testing Dojo event (Testaus Dojo työpaja)
 
 
-  * Aikataulu
+  * Aikataulu 
   * Paikka
-
-
   * Agenda ?
