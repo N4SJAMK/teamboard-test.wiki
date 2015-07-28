@@ -18,3 +18,5 @@
 ![Charts](http://st2015.n4sjamk.org/Testlink1911/lib/results/overallPieChart.php?apikey=&tplan_id=20540)
 ## More Info
 These tests are run with ipad chrome and linux mozilla firefox.
+
+Old System Testing results:
