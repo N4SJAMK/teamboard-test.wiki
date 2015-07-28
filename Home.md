@@ -8,8 +8,9 @@
   * [System Testing](contriboard-manual-test-cases)
   * [Collaborative Acceptance Testing](collaborative-acceptance-testing-results)
   * [TestingDOJO](contriboard-testing-dojo-workshop)
-  * [Performance Testing Results]()
+  * [Performance Testing Results](https://github.com/N4SJAMK/locust-contriboard/wiki/contriboard-performance-test-results)
 
 # Report Templates
 
   * [Test Report Templates](https://github.com/narsuman/software-testing-course/wiki/system-testing-note-template)
+  * [Performance Test Report Template](https://github.com/N4SJAMK/locust-contriboard/wiki/contriboard-performance-test-results)
