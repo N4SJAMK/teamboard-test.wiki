@@ -14,9 +14,13 @@
 
 ## Verdict/Result
 
-[Result list](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540 )
+General view
+
 ![Charts](http://st2015.n4sjamk.org/Testlink1911/lib/results/overallPieChart.php?apikey=&tplan_id=20540)
-[Link to all tested builds](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?apikey=406840fdd07852029c12d6a2aa64720d0afe3a837967c5512f1423820262fd40&tproject_id=19932&tplan_id=20540)
+
+
+  * [Result list](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?format=0&tplan_id=20540 )
+  * [Link to all tested builds](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?apikey=406840fdd07852029c12d6a2aa64720d0afe3a837967c5512f1423820262fd40&tproject_id=19932&tplan_id=20540)
 
 ## More Info
 These tests are run with ipad chrome and linux mozilla firefox.
