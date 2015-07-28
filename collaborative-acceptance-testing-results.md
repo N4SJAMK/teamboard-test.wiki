@@ -3,6 +3,7 @@ Taneli
 testaan: OSX Yosemite Version 8.0.5 (10600.5.17)
           http://foreman.n4sjamk.org/boards/55b1deadb7f9eb2200b778a8/access/d440c8d4
 Jul 24, 2015 9:44
+> 
 Jarmo
 ubuntu 14.04 Firefox 38.0
 Heli
