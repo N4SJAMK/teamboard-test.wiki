@@ -9,4 +9,4 @@
   * [Collaborative Acceptance Testing](collaborative-acceptance-testing-results)
   * [TestingDOJO](contriboard-testing-dojo-workshop)
 
-  * [Test Report Templates](https://github.com/narsuman/software-testing-course/wiki/testing-notes-190302015)
+  * [Test Report Templates](https://github.com/narsuman/software-testing-course/wiki/system-testing-note-template)
