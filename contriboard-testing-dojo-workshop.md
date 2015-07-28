@@ -4,10 +4,15 @@
 
   * Aikataulu Syksyn aikana Maanantait ? [Päivyri](https://www.paivyri.fi/) 
   * Paikka JAMK Luokka (D336) 
-  * Agenda 
 
-Vielä auki..
 
+### Agenda 
+
+
+  * Testikohteen esittely
+  * Aiemman testauksen läpikäynti lyhyesti
+  * Mob Sessio   
+  * Yhteenveto
 
 
 
