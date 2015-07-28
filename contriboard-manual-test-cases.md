@@ -1,4 +1,4 @@
-# Manual test results:
+# Manual System test results:
 
 
 ## SUT configuration
