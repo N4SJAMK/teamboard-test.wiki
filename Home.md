@@ -5,7 +5,7 @@
   * [Robot Framework Regression test results](contriboard-robot-framework-regression-test-results)
   * [Stability test results](contriboard-stability-test-results)
   * [Stability with Noise test results](contriboard-stability-with-noise-test-results)
-  * [Manual System Testing](contriboard-manual-test-cases)
+  * [Manual Functional System Testing](contriboard-manual-test-cases)
   * [Performance Testing Results](https://github.com/N4SJAMK/locust-contriboard/wiki/contriboard-performance-test-results)
 
 
