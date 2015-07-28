@@ -6,4 +6,5 @@
   * [Stability test results](contriboard-stability-test-results)
   * [Stability with Noise test results](contriboard-stability-with-noise-test-results)
   * [Manual test cases](contriboard-manual-test-cases)
+  * [Collaborative Acceptance Testing](collaborative-acceptance-testing-results)
   * [TestingDOJO](contriboard-testing-dojo-workshop)
