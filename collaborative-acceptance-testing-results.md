@@ -1,4 +1,4 @@
-> 
+`
 Taneli
 testaan: OSX Yosemite Version 8.0.5 (10600.5.17)
           http://foreman.n4sjamk.org/boards/55b1deadb7f9eb2200b778a8/access/d440c8d4
@@ -503,6 +503,4 @@ Heli
 :D
 Tossa sille matille se syy miksei välttämättä haluu loggaa sisään omalla google+ tai facebook tunnuksella :——D
 NarsuMan
-Niin :)
-
-> 
+Niin :)`
