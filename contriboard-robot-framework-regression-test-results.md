@@ -3,7 +3,7 @@
 
 ## SUT configuration
 
-* Client version	v1.2.124
+* Client version	v1.2.126
 * API version	v0.4.42
 * IO version       v0.2.9
 * IMG version	v0.1.10
@@ -14,7 +14,7 @@
 
 ## Script version
 
-[Commit](https://github.com/N4SJAMK/teamboard-test/commit/8f7d2e1327a6217344cf0e7289c9f5f875ac443d)
+[Commit](https://github.com/N4SJAMK/teamboard-test/commit/be28ea96d3f532d277e1e58b8946adf245f51f43)
 
 ## Verdict/Result
 ```
@@ -48,14 +48,14 @@ Scenario1                                                             | PASS |
 24 tests total, 24 passed, 0 failed
 ```
 ```
-Scenario2                                                             | FAIL |
-31 critical tests, 28 passed, 3 failed
-31 tests total, 28 passed, 3 failed
+Scenario2                                                             | PASS |
+31 critical tests, 31 passed, 0 failed
+31 tests total, 31 passed, 0 failed
 ```
 ```
-Scenario3                                                             | FAIL |
-10 critical tests, 5 passed, 5 failed
-10 tests total, 5 passed, 5 failed
+Scenario3                                                             | PASS |
+10 critical tests, 10 passed, 0 failed
+10 tests total, 10 passed, 0 failed
 ```
 ```
 Scenario4                                                             | FAIL |
@@ -68,9 +68,9 @@ Scenario5                                                             | FAIL |
 18 tests total, 17 passed, 1 failed
 ```
 ```
-Scenario6                                                             | FAIL |
-15 critical tests, 14 passed, 1 failed
-15 tests total, 14 passed, 1 failed
+Scenario6                                                             | PASS |
+15 critical tests, 15 passed, 0 failed
+15 tests total, 15 passed, 0 failed
 ```
 
 ## More Info
