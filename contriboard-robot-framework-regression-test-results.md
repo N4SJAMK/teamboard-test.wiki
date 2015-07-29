@@ -3,18 +3,18 @@
 
 ## SUT configuration
 
-* Client version	v1.2.100
-* API version	v0.4.38
+* Client version	v1.2.124
+* API version	v0.4.42
 * IO version       v0.2.9
 * IMG version	v0.1.10
 
 ## Execution Day:
 
-24.7.2015 13:03
+29.7.2015 11:30
 
 ## Script version
 
-[Commit](https://github.com/N4SJAMK/teamboard-test/commit/886442fdc515dd2ac7915bd45e51ecaf3692138d)
+[Commit](https://github.com/N4SJAMK/teamboard-test/commit/8f7d2e1327a6217344cf0e7289c9f5f875ac443d)
 
 ## Verdict/Result
 ```
@@ -48,24 +48,29 @@ Scenario1                                                             | PASS |
 24 tests total, 24 passed, 0 failed
 ```
 ```
-Scenario2                                                             | PASS |
-31 critical tests, 31 passed, 0 failed
-31 tests total, 31 passed, 0 failed
+Scenario2                                                             | FAIL |
+31 critical tests, 28 passed, 3 failed
+31 tests total, 28 passed, 3 failed
 ```
 ```
-Scenario3                                                             | PASS |
-10 critical tests, 10 passed, 0 failed
-10 tests total, 10 passed, 0 failed
+Scenario3                                                             | FAIL |
+10 critical tests, 5 passed, 5 failed
+10 tests total, 5 passed, 5 failed
 ```
 ```
-Scenario4                                                             | PASS |
-16 critical tests, 16 passed, 0 failed
-16 tests total, 16 passed, 0 failed
+Scenario4                                                             | FAIL |
+16 critical tests, 15 passed, 1 failed
+16 tests total, 15 passed, 1 failed
 ```
 ```
-Scenario5                                                             | PASS |
-18 critical tests, 18 passed, 0 failed
-18 tests total, 18 passed, 0 failed
+Scenario5                                                             | FAIL |
+18 critical tests, 17 passed, 1 failed
+18 tests total, 17 passed, 1 failed
+```
+```
+Scenario6                                                             | FAIL |
+15 critical tests, 14 passed, 1 failed
+15 tests total, 14 passed, 1 failed
 ```
 
 ## More Info
