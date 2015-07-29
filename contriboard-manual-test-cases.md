@@ -21,11 +21,11 @@ General view
 
   * [Result list](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?apikey=b02af3af275bc78b07807913c9553c16c76ccd9cbc8e2d121c53d3c73537cf28&tproject_id=21268&tplan_id=21269)
   * [Chartresult list](http://st2015.n4sjamk.org/Testlink1911/lib/results/charts.php?apikey=b02af3af275bc78b07807913c9553c16c76ccd9cbc8e2d121c53d3c73537cf28&tproject_id=21268&tplan_id=21269&format=0)
-  * [Link to all tested builds](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?apikey=406840fdd07852029c12d6a2aa64720d0afe3a837967c5512f1423820262fd40&tproject_id=19932&tplan_id=20540)
+  * [Link to all tested builds](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?apikey=b02af3af275bc78b07807913c9553c16c76ccd9cbc8e2d121c53d3c73537cf28&tproject_id=21268&tplan_id=21269)
 
 ## More Info
 These tests are run with ipad chrome and linux mozilla firefox.
 
-
+Test cases can be found [here](http://st2015.n4sjamk.org/Testlink1911/index.php?caller=login).
 
 Old System Testing results:
