@@ -3,14 +3,14 @@
 
 ## SUT configuration
 
-* Client version	v1.2.126
-* API version	v0.4.42
+* Client version	v1.2.128
+* API version	v0.4.43
 * IO version       v0.2.9
 * IMG version	v0.1.10
 
 ## Execution Day:
 
-29.7.2015 11:30
+29.7.2015 12:39
 
 ## Script version
 
