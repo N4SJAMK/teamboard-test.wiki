@@ -16,7 +16,7 @@
 
 General view
 
-![Charts](http://st2015.n4sjamk.org/Testlink1911/lib/results/platformPieChart.php?apikey=b02af3af275bc78b07807913c9553c16c76ccd9cbc8e2d121c53d3c73537cf28&tplan_id=21269&platform_id=10)
+![Chart for iPad tests](http://i.imgur.com/zdOmNcy.png)
 
 
   * [Result list](http://st2015.n4sjamk.org/Testlink1911/lib/results/resultsTC.php?apikey=b02af3af275bc78b07807913c9553c16c76ccd9cbc8e2d121c53d3c73537cf28&tproject_id=21268&tplan_id=21269)
