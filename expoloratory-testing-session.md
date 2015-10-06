@@ -1,6 +1,6 @@
 ## Exploratory Testing Session
 
-Jyväskylä Testing professionals & N4S@JAMK-project team organized a Testing MOB happening which was conducted by (Maaret Pyhäjärvi)[https://www.linkedin.com/in/maaret].   
+Jyväskylä Testing professionals & N4S@JAMK-project team organized a Testing MOB happening which was conducted by [Maaret Pyhäjärvi](https://www.linkedin.com/in/maaret).   
 
 Down below you will find all material from workshop. We will add more during this week...
 
