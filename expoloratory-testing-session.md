@@ -29,19 +29,22 @@ Down below you will find all material from workshop. We will add more during thi
 
 
 
-### Tools and Links
+### Tools and Links 
 
 
   * Bug Magnet: https://chrome.google.com/webstore/detail/bug-magnet/efhedldbjahpgjcneebmbolkalbhckfi?hl=en
-  * vagrant: https://www.vagrantup.com/
-  * robot framework: http://robotframework.org/
+  * Vagrant: https://www.vagrantup.com/
+  * Robot Framework: http://robotframework.org/
   * Locust http://locust.io/
   * fMBT https://01.org/fmbt 
   * MBPet http://cloud1.cs.abo.fi:8181/
+  * Noise https://github.com/N4SJAMK/contriboard-noise-tester
 
 
 ### Mindmap
 
+  * https://en.wikipedia.org/wiki/Mind_map
+  * Open Source mind map tool: http://freemind.sourceforge.net/wiki/index.php/Main_Page
 
 
 ### Links and 
