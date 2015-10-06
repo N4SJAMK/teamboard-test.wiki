@@ -24,6 +24,13 @@ We had a testing session at JAMK with Maaret Pyhäjärvi. Here is a collection o
 ### Tools and Links
 
 
+  * Bug Magnet: https://chrome.google.com/webstore/detail/bug-magnet/efhedldbjahpgjcneebmbolkalbhckfi?hl=en
+  * vagrant: https://www.vagrantup.com/
+  * robot framework: http://robotframework.org/
+  * Locust http://locust.io/
+  * fMBT https://01.org/fmbt 
+  * MBPet http://cloud1.cs.abo.fi:8181/
+
 
 ### Mindmap
 
