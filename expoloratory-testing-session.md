@@ -11,7 +11,7 @@ Down below you will find all material from workshop. We will add more during thi
 
 ![](https://www.dropbox.com/s/tngyektj34h20c1/2015-10-05%2014.12.35.jpg?dl=1)
 
-
+![](https://www.dropbox.com/s/b70kaspuz2bzo5n/DSC02060.JPG?dl=1)
 
 ### Results:
 
