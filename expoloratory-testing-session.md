@@ -23,7 +23,7 @@ We had a testing session at JAMK with Maaret Pyhäjärvi. Here is a collection o
 
 ### Presentations:
 
-
+  * [Narsus's presentation](https://jamkstudent-my.sharepoint.com/personal/marko_rintamaki_jamk_fi/_layouts/15/guestaccess.aspx?guestaccesstoken=QyyDwxABzr8Dvx7%2fUPC4ky7WUgk8eoZpBarDKORWf%2fg%3d&docid=047bc298a4e264b43a7fa6d47d5c6bb82)
 
 
 
@@ -43,3 +43,5 @@ We had a testing session at JAMK with Maaret Pyhäjärvi. Here is a collection o
 
 
 ### Links and 
+
+
