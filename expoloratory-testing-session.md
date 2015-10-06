@@ -9,11 +9,17 @@ We had a testing session at JAMK with Maaret Pyhäjärvi. Here is a collection o
 
 ![](https://www.dropbox.com/s/tngyektj34h20c1/2015-10-05%2014.12.35.jpg?dl=1)
 
-![](https://www.dropbox.com/s/kzo0kq73ue1uusu/2015-10-05%2016.08.29.jpg?dl=1)
+
 
 ### Results:
 
+  * Comments 
+
 ![](https://www.dropbox.com/s/cciot7kgukd1kdf/2015-10-05%2016.08.06.jpg?dl=1)
+
+  * Maarit's mindset as a tester
+
+![](https://www.dropbox.com/s/kzo0kq73ue1uusu/2015-10-05%2016.08.29.jpg?dl=1)
 
 ### Presentations:
 
