@@ -32,7 +32,7 @@ Down below you will find all material from workshop. We will add more during thi
 ### Tools and Links 
 
 
-  * Bug Magnet: https://chrome.google.com/webstore/detail/bug-magnet/efhedldbjahpgjcneebmbolkalbhckfi?hl=en
+  * [Bug Magnet](https://chrome.google.com/webstore/detail/bug-magnet/efhedldbjahpgjcneebmbolkalbhckfi?hl=en) Chrome plugin, jolla voi generoida näppärästi testimateriaalia!
   * [Vagrant](https://www.vagrantup.com/)
   * [Robot Framework](http://robotframework.org/)
   * [Locust](http://locust.io/)
