@@ -4,7 +4,9 @@
 
   * [Manual Functional System Testing](contriboard-manual-test-cases)
   * [Collaborative Acceptance Testing](collaborative-acceptance-testing-results)
-   
+  * [Expoloratory Testing Session](expoloratory-testing-session)   
+
+
 
 ## Regression testing 
 
