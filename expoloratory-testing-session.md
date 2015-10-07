@@ -52,4 +52,4 @@ Down below you will find all material from workshop. We will add more during thi
 ### Links and 
 
   * Open Source mind map tool: http://freemind.sourceforge.net/wiki/index.php/Main_Page
-
+  * [Opintopolku in Contriboard](http://contriboard.n4sjamk.org/boards/55e4737d717e1723000b1ec8/access/a6e3f629)
