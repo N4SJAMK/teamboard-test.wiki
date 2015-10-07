@@ -49,6 +49,8 @@ Down below you will find all material from workshop. We will add more during thi
   * [Contriboard mindmap as Mindmup-format](https://www.dropbox.com/s/dwtaj7pfortm2id/Contriboard%204.10.2015.mup?dl=1)
   * [Contriboard mindmap as PDF](https://www.dropbox.com/s/l2m4061d84gf6yd/ContriboardModel.pdf?dl=1)
 
+![](https://www.dropbox.com/s/nohe4dpqwocnoda/ContriboardModel.png?dl=1)
+
 ### Links and 
 
   * Open Source mind map tool: http://freemind.sourceforge.net/wiki/index.php/Main_Page
