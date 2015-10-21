@@ -29,7 +29,9 @@ Agenda:
 ### DevOps environment "Corolla"
 
   * [Corolla workflow and tool chain](https://www.youtube.com/watch?v=c7A9oHY9r-Y)
-# Next targets and interests (Business cases Digia + Tieto + You ?) 
+# Next targets and interests (
+
+  * Business cases Digia + Tieto + You ?) 
 
   * [Docker and Windows](http://www.theregister.co.uk/2015/08/31/hands_on_with_windows_server_2016_containers/)
   * [Kubernetes](http://kubernetes.io/)
