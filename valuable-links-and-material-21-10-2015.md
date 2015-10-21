@@ -21,7 +21,7 @@ Agenda:
 
 ### Testing
 
-  * [Test resulst](https://github.com/N4SJAMK/teamboard-test/wiki)
+  * [Test results](https://github.com/N4SJAMK/teamboard-test/wiki)
   * [Test scripts](https://github.com/N4SJAMK/teamboard-test)
   * [Test Environments](https://github.com/N4SJAMK/contriboard_test_automation_envs)
   * [Youtube](https://www.youtube.com/results?search_query=contriboard)
