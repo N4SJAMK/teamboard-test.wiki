@@ -10,20 +10,23 @@ Agenda:
   * [N4S@JAMK and Docker](https://jamkstudent-my.sharepoint.com/personal/janne_alatalo_jamk_fi/_layouts/15/guestaccess.aspx?guestaccesstoken=gixAAuWDManFe2teC2k3zpKMzLCB0%2bLgNF%2bLG7FNko4%3d&docid=03bd7c4e13f324e2b95a144a3135a3307)
 
 
-Some Links:
+# Some Links:
 
+### Contriboard
 
   * [What is the Contriboard ?](https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet---English)
   * [Contriboard project in github](https://github.com/N4SJAMK/teamboard-meta/wiki)
   * [Contriboard Landing Pages](http://n4sjamk.github.io/contriboard/)
   * [Contriboard service](http://contriboard.n4sjamk.org/login)
+
+### Testing
+
   * [Test resulst](https://github.com/N4SJAMK/teamboard-test/wiki)
   * [Test scripts](https://github.com/N4SJAMK/teamboard-test)
   * [Test Environments](https://github.com/N4SJAMK/contriboard_test_automation_envs)
   * [Youtube](https://www.youtube.com/results?search_query=contriboard)
 
-
-### Some Future targets and interest 
+# Next targets and interests (Business cases Digia + Tieto + You ?) 
 
   * [Docker and Windows](http://www.theregister.co.uk/2015/08/31/hands_on_with_windows_server_2016_containers/)
   * [Kubernetes](http://kubernetes.io/)
