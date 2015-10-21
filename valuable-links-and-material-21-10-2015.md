@@ -1,9 +1,16 @@
-### There is collection of important material
+### Collection of interesting material ?
+
+Agenda:
+
+  * About N4S@JAMK-project team and Contriboard
+  * Test automation in context of Contriboard
+  * 
 
 
   * [General Presentation](https://jamkstudent-my.sharepoint.com/personal/marko_rintamaki_jamk_fi/_layouts/15/WopiFrame.aspx?sourcedoc={19C71DC2-612B-4D67-9824-CB4217105174}&file=Presentation.pptx&action=default)
 
   * [N4S@JAMK and Docker](https://jamkstudent-my.sharepoint.com/personal/janne_alatalo_jamk_fi/_layouts/15/guestaccess.aspx?guestaccesstoken=gixAAuWDManFe2teC2k3zpKMzLCB0%2bLgNF%2bLG7FNko4%3d&docid=03bd7c4e13f324e2b95a144a3135a3307)
+
 
 
   * [What is the Contriboard ?](https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet---English)
