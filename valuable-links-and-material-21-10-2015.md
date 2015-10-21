@@ -26,9 +26,17 @@ Agenda:
   * [Test Environments](https://github.com/N4SJAMK/contriboard_test_automation_envs)
   * [Youtube](https://www.youtube.com/results?search_query=contriboard)
 
+
+ 
 ### DevOps environment "Corolla"
 
   * [Corolla workflow and tool chain](https://www.youtube.com/watch?v=c7A9oHY9r-Y)
+
+### Other solutions: Noise and Jarmo
+
+  * [Noise](https://github.com/N4SJAMK/contriboard-noise-tester)
+  * [Jarmo](https://github.com/N4SJAMK/jarmo)
+
 # Next targets and interests (
 
   * Business cases (Digia + Tieto + You ?) 
