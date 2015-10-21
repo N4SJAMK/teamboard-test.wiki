@@ -6,3 +6,11 @@
 [
 [Links to test environments]()
 
+
+### Some Future targets and interest 
+
+  * [Docker and Windows](http://www.theregister.co.uk/2015/08/31/hands_on_with_windows_server_2016_containers/)
+  * [Kubernetes](http://kubernetes.io/)
+  * [CoreOS](https://coreos.com/)
+  * [Mesos](http://mesos.apache.org/)
+  * [Mesos + Kubernetes](https://mesosphere.com/blog/2014/12/12/kubernetes-on-mesos/)
