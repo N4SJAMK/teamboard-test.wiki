@@ -5,12 +5,9 @@ Jyväskylä Testing professionals & N4S@JAMK-project team organized a Testing MO
 Down below you will find all material from workshop. We will add more during this week...
 
 
-### Contriboard-service as 
+### Contriboard-service as [Mind Mup](https://github.com/N4SJAMK/teamboard-test/raw/master/Testing-mob-images/ContriboardModel.pdf)
 
 ![https://github.com/N4SJAMK/teamboard-test/raw/master/Testing-mob-images/ContriboardModel.pdf](https://github.com/N4SJAMK/teamboard-test/raw/master/Testing-mob-images/ContriboardModel.png)
-
-* https://github.com/N4SJAMK/teamboard-test/raw/master/Testing-mob-images/ContriboardModel.pdf
-
 
 ### Results:
 
