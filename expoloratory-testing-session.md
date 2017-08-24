@@ -7,7 +7,7 @@ Down below you will find all material from workshop. We will add more during thi
 
 ### Some images
 
-![](https://www.dropbox.com/s/j2gat46f4w0dccw/2015-10-05%2014.11.10.jpg?dl=1)
+![](https://github.com/N4SJAMK/teamboard-test/raw/master/Testing-mob-images/ContriboardModel.png)
 
 ![](https://www.dropbox.com/s/tngyektj34h20c1/2015-10-05%2014.12.35.jpg?dl=1)
 
